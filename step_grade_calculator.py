@@ -1,6 +1,7 @@
+# TANUSH FATEHCHANDKA (RA2511056010113) - DONE
+# VIRAJ CHITLANGIA (RA2511056010140) - DONE
 
-
-#C1
+# C1
 class Student:
     def __init__(self, name, age, course):
         self.name = name
@@ -11,14 +12,14 @@ class Enrollment:
     def __init__(self, name, age, course):
         self.student = Student(name, age, course)
 
-#C2 
+# C2 
 class ProfileViewer:
     def __init__(self, student):
         self.student = student 
     def display(self):
         print(f"Name: {self.student.name}, Age: {self.student.age}, Course: {self.student.course}")
 
-#C3
+# C3
 class ScoreTracker:
     def __init__(self, student):
         self.student = student
@@ -28,7 +29,7 @@ class ScoreTracker:
             self.total += i
         return self.total
 
-#C4 
+# C4 
 class GradeChecker:
     def __init__(self, student):
         self.student = student
@@ -38,7 +39,7 @@ class GradeChecker:
                 return False
         return True
 
-#C5
+# C5
 class WelcomeDesk:
     def __init__(self, student):
         self.student = student
@@ -49,7 +50,7 @@ class WelcomeDesk:
                 return 
         print("Course not recognized")
 
-#C6
+# C6
 class SummaryReport:
     def __init__(self, student, total, passedStatus):
         self.student = student
@@ -82,4 +83,5 @@ wd = WelcomeDesk(e.student)
 wd.greetByCourse(validCourses)
 
 sr = SummaryReport(e.student, total, passed)
+sr.printReport(), total, passed)
 sr.printReport()
